@@ -20,3 +20,5 @@ keywords:
   - grouped cross-validation
   - reproducible research
 abstract: "This repository contains the Python/Jupyter Notebook workflow used to analyse phenolic standard mixtures across total antioxidant activity assays. The workflow includes combinatorial design, standard-curve assessment, exploratory analysis, supervised machine-learning model comparison, grouped independent validation, and residual-based classification of model-defined interaction patterns."
+
+doi: "10.5281/zenodo.21126173"

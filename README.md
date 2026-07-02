@@ -170,8 +170,13 @@ A machine-readable citation file is provided as:
 ```text
 CITATION.cff
 ```
+---
 
-A Zenodo DOI will be added after repository archiving.
+## Zenodo
+
+The archived release is available on Zenodo:
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21126173.svg)](https://doi.org/10.5281/zenodo.21126173)
 
 ---
 
