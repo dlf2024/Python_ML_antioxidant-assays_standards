@@ -1,0 +1,10 @@
+Software Requirements
+Python 3.12
+JupyterLab
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+networkx

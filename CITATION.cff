@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript and this code repository."
+title: "Assessing the Accuracy of Total Antioxidant Activity Methods Using Machine Learning Approaches"
+authors:
+  - family-names: Vincent
+    given-names: Delphine
+  - family-names: Alam
+    given-names: Muneeba
+date-released: 2026-07-02
+version: "1.0.0"
+repository-code: "https://github.com/dlf2024/Python_ML_antioxidant-assays_standards"
+license: "MIT"
+keywords:
+  - antioxidant assays
+  - total antioxidant activity
+  - phenolic standards
+  - machine learning
+  - XGBoost
+  - Random Forest
+  - grouped cross-validation
+  - reproducible research
+abstract: "This repository contains the Python/Jupyter Notebook workflow used to analyse phenolic standard mixtures across total antioxidant activity assays. The workflow includes combinatorial design, standard-curve assessment, exploratory analysis, supervised machine-learning model comparison, grouped independent validation, and residual-based classification of model-defined interaction patterns."

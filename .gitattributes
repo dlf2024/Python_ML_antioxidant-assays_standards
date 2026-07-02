@@ -1,2 +1,24 @@
-# Auto detect text files and perform LF normalization
+# Auto-detect text files and normalise line endings
 * text=auto
+
+# Jupyter notebooks
+*.ipynb text eol=lf
+
+# Python and markdown files
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+
+# Images and binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+
+# Keep CSV diffs readable
+*.csv diff

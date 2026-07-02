@@ -1,0 +1,10 @@
+Hyperparameter,Selected_value
+colsample_bytree,0.8
+gamma,0.01
+learning_rate,0.2
+max_depth,8.0
+min_child_weight,10.0
+n_estimators,300.0
+reg_alpha,0.001
+reg_lambda,1.0
+subsample,0.6

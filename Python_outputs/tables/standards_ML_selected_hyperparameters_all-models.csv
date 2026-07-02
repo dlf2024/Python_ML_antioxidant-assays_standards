@@ -1,0 +1,17 @@
+Model,Hyperparameter,Selected_value
+Linear Regression,fit_intercept,True
+Random Forest,bootstrap,True
+Random Forest,max_depth,10
+Random Forest,max_features,sqrt
+Random Forest,min_samples_leaf,3
+Random Forest,min_samples_split,4
+Random Forest,n_estimators,800
+XGBoost tuned,colsample_bytree,0.8
+XGBoost tuned,gamma,0.01
+XGBoost tuned,learning_rate,0.2
+XGBoost tuned,max_depth,8.0
+XGBoost tuned,min_child_weight,10.0
+XGBoost tuned,n_estimators,300.0
+XGBoost tuned,reg_alpha,0.001
+XGBoost tuned,reg_lambda,1.0
+XGBoost tuned,subsample,0.6

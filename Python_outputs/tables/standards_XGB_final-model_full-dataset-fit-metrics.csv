@@ -1,0 +1,2 @@
+Model,n_rows,n_features,R2_full_dataset_fit,MAE_full_dataset_fit,RMSE_full_dataset_fit
+Final tuned XGBoost refitted on full dataset,1236,8,0.9688474473165012,0.04325344198857025,0.06552433932531909
