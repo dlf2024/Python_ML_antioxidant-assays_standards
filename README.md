@@ -22,7 +22,7 @@ The workflow evaluates antioxidant assay responses from phenolic standard mixtur
 
 ## Graphical Workflow
 
-![Graphical workflow of the antioxidant assay machine-learning analysis](workflow_figures/graphical-workflow.png)
+![Graphical workflow of the antioxidant assay machine-learning analysis](workflow_figure/graphical-workflow.png)
 
 ---
 
